@@ -212,7 +212,9 @@ No version column, on purpose (ADR-022): the attribution an MIT/ISC/BSD/Apache-2
 | Package | SPDX license | Copyright |
 |---------|--------------|-----------|
 | `@auth/core` | ISC | Copyright (c) 2022-2024, Balázs Orbán |
-| `@emnapi/runtime` | MIT | Copyright (c) 2021-present Toyobayashi |
+| `@eloqnt/extractor` | MIT | Copyright (c) 2026 Jan Amann |
+| `@eloqnt/messages` | MIT | Copyright (c) 2026 Jan Amann |
+| `@emnapi/runtime` | MIT | toyobayashi (npm registry `author`, no local LICENSE file — package not installed under this platform's node_modules) |
 | `@formatjs/fast-memoize` | MIT | Copyright (c) 2023 FormatJS |
 | `@formatjs/icu-messageformat-parser` | MIT | Copyright (c) 2023 FormatJS |
 | `@formatjs/icu-skeleton-parser` | MIT | Copyright (c) 2023 FormatJS |
@@ -264,7 +266,7 @@ No version column, on purpose (ADR-022): the attribution an MIT/ISC/BSD/Apache-2
 | `typescript` | Apache-2.0 | Microsoft Corp. (npm package.json `author`) |
 | `use-intl` | MIT | Copyright (c) 2024 Jan Amann |
 
-2 of 52 entries are `UNVERIFIED` (no LICENSE file present locally and no npm author/maintainer metadata found).
+2 of 54 entries are `UNVERIFIED` (no LICENSE file present locally and no npm author/maintainer metadata found).
 
 - `client-only`: UNVERIFIED — no `author` field in package.json, no bundled LICENSE file; registry `maintainers` reflects only the publishing npm account (sebmarkbage), not an asserted copyright holder; upstream request to add a LICENSE file was closed "not planned" (facebook/react#27242, verified 2026-09-23)
 
@@ -1175,12 +1177,14 @@ USE OR OTHER DEALINGS IN THE SOFTWARE.
 
 The list below is what `scripts/check-third-party-notices-web-drift.sh` compares against `norintegrate-web/package-lock.json` (permissive side). Every non-dev, non-excluded package (SUPERSET, see above), `name<TAB>license`, one per line — no version, for the reason given under "Entries" above.
 
-- Generated/verified: 2026-11-28
+- Generated/verified: 2026-12-06
 - Platform used for the exclusion pass: `linux`/musl (fixed — matches `docker/web.Dockerfile`'s `node:24-alpine`, independent of the host this was generated on)
 - Host this file was generated on (copyright-line lookups only): `darwin`/`arm64`
 
 <!-- permissive-inventory:start -->
 @auth/core	ISC
+@eloqnt/extractor	MIT
+@eloqnt/messages	MIT
 @emnapi/runtime	MIT
 @formatjs/fast-memoize	MIT
 @formatjs/icu-messageformat-parser	MIT
