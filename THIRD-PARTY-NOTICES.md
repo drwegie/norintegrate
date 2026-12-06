@@ -31,22 +31,22 @@ scripts/check-third-party-drift.sh
 
 It re-resolves `runtimeClasspath` and diffs it against the recorded list at `group:artifact` granularity, exiting non-zero if an artifact has been added or dropped.
 
-- Generated: 2026-10-24
-- Source commit: `76cb5a0`
-- Artifacts covered: **151**
+- Generated: 2026-12-06
+- Source commit: `b4f696c`
+- Artifacts covered: **148**
 
 ## Summary
 
 | License | Artifacts |
 |---------|-----------|
-| Apache-2.0 | 124 |
+| Apache-2.0 | 121 |
 | EDL-1.0 | 8 |
 | MIT | 8 |
 | EPL-2.0 | 5 |
 | BSD-3-Clause | 3 |
 | BSD-2-Clause | 2 |
 | MIT-0 | 1 |
-| **Total** | **151** |
+| **Total** | **148** |
 
 No dependency is under a strong copyleft license (the GPL/AGPL/SSPL family); none is present. 5 dependencies are under EPL-2.0, which is *weak* copyleft: its reciprocal obligations attach to modifications of the EPL-licensed files themselves, not to code that merely depends on them. norintegrate consumes all of them as unmodified binaries from Maven Central, so no source-disclosure obligation attaches to norintegrate's own code. Where an artifact is offered under a choice of licenses, the elected license is stated explicitly with the artifact.
 
@@ -73,14 +73,6 @@ No dependency is under a strong copyleft license (the GPL/AGPL/SSPL family); non
   <sub>[Maven Central](https://central.sonatype.com/artifact/com.ethlo.time/itu)</sub>
 - `com.fasterxml.jackson.core:jackson-annotations`  
   <sub>[Maven Central](https://central.sonatype.com/artifact/com.fasterxml.jackson.core/jackson-annotations)</sub>
-- `com.fasterxml.jackson.core:jackson-core`  
-  <sub>[Maven Central](https://central.sonatype.com/artifact/com.fasterxml.jackson.core/jackson-core)</sub>
-- `com.fasterxml.jackson.core:jackson-databind`  
-  <sub>[Maven Central](https://central.sonatype.com/artifact/com.fasterxml.jackson.core/jackson-databind)</sub>
-- `com.fasterxml.jackson.dataformat:jackson-dataformat-yaml`  
-  <sub>[Maven Central](https://central.sonatype.com/artifact/com.fasterxml.jackson.dataformat/jackson-dataformat-yaml)</sub>
-- `com.fasterxml.jackson.datatype:jackson-datatype-jsr310`  
-  <sub>[Maven Central](https://central.sonatype.com/artifact/com.fasterxml.jackson.datatype/jackson-datatype-jsr310)</sub>
 - `com.fasterxml:classmate`  
   <sub>[Maven Central](https://central.sonatype.com/artifact/com.fasterxml/classmate)</sub>
 - `com.github.victools:jsonschema-generator`  
@@ -123,12 +115,14 @@ No dependency is under a strong copyleft license (the GPL/AGPL/SSPL family); non
   <sub>[Maven Central](https://central.sonatype.com/artifact/io.prometheus/prometheus-metrics-model)</sub>
 - `io.prometheus:prometheus-metrics-tracer-common`  
   <sub>[Maven Central](https://central.sonatype.com/artifact/io.prometheus/prometheus-metrics-tracer-common)</sub>
+- `io.swagger.core.v3:swagger-annotations`  
+  <sub>[Maven Central](https://central.sonatype.com/artifact/io.swagger.core.v3/swagger-annotations)</sub>
 - `io.swagger.core.v3:swagger-annotations-jakarta`  
   <sub>[Maven Central](https://central.sonatype.com/artifact/io.swagger.core.v3/swagger-annotations-jakarta)</sub>
-- `io.swagger.core.v3:swagger-core-jakarta`  
-  <sub>[Maven Central](https://central.sonatype.com/artifact/io.swagger.core.v3/swagger-core-jakarta)</sub>
-- `io.swagger.core.v3:swagger-models-jakarta`  
-  <sub>[Maven Central](https://central.sonatype.com/artifact/io.swagger.core.v3/swagger-models-jakarta)</sub>
+- `io.swagger.core.v3:swagger-core`  
+  <sub>[Maven Central](https://central.sonatype.com/artifact/io.swagger.core.v3/swagger-core)</sub>
+- `io.swagger.core.v3:swagger-models`  
+  <sub>[Maven Central](https://central.sonatype.com/artifact/io.swagger.core.v3/swagger-models)</sub>
 - `jakarta.inject:jakarta.inject-api`  
   <sub>[Maven Central](https://central.sonatype.com/artifact/jakarta.inject/jakarta.inject-api)</sub>
 - `jakarta.validation:jakarta.validation-api`  
@@ -392,7 +386,7 @@ No dependency is under a strong copyleft license (the GPL/AGPL/SSPL family); non
 
 ## Bundled NOTICE files (Apache-2.0 section 4(d))
 
-87 of the distributed artifacts bundle a `META-INF/NOTICE` file. Their contents are reproduced below, deduplicated to 31 distinct notices — several artifacts from the same project ship byte-identical text.
+90 of the distributed artifacts bundle a `META-INF/NOTICE` file. Their contents are reproduced below, deduplicated to 30 distinct notices — several artifacts from the same project ship byte-identical text.
 
 <details>
 <summary><code>com.fasterxml:classmate</code></summary>
@@ -412,12 +406,7 @@ Copyright 2007-, Tatu Saloranta (tatu.saloranta@iki.fi)
 </details>
 
 <details>
-<summary><code>com.fasterxml.jackson.core:jackson-annotations (+1 more)</code></summary>
-
-Applies to:
-
-- `com.fasterxml.jackson.core:jackson-annotations`
-- `com.fasterxml.jackson.core:jackson-databind`
+<summary><code>com.fasterxml.jackson.core:jackson-annotations</code></summary>
 
 ```text
 # Jackson JSON processor
@@ -439,115 +428,6 @@ To find the details that apply to this artifact see the accompanying LICENSE fil
 ## Credits
 
 A list of contributors may be found from CREDITS(-2.x) file, which is included
-in some artifacts (usually source distributions); but is always available
-from the source code management (SCM) system project uses.
-```
-
-</details>
-
-<details>
-<summary><code>com.fasterxml.jackson.core:jackson-core</code></summary>
-
-```text
-# Jackson JSON processor
-
-Jackson is a high-performance, Free/Open Source JSON processing library.
-It was originally written by Tatu Saloranta (tatu.saloranta@iki.fi), and has
-been in development since 2007.
-It is currently developed by a community of developers.
-
-## Copyright
-
-Copyright 2007-, Tatu Saloranta (tatu.saloranta@iki.fi)
-
-## Licensing
-
-Jackson 2.x core and extension components are licensed under Apache License 2.0
-To find the details that apply to this artifact see the accompanying LICENSE file.
-
-## Credits
-
-A list of contributors may be found from CREDITS(-2.x) file, which is included
-in some artifacts (usually source distributions); but is always available
-from the source code management (SCM) system project uses.
-
-## FastDoubleParser
-
-jackson-core bundles a shaded copy of FastDoubleParser <https://github.com/wrandelshofer/FastDoubleParser>.
-That code is available under an MIT license <https://github.com/wrandelshofer/FastDoubleParser/blob/main/LICENSE>
-under the following copyright.
-
-Copyright © 2023 Werner Randelshofer, Switzerland. MIT License.
-
-See FastDoubleParser-LICENSE and also FastDoubleParser-ThirdParty-LICENSE for details of other source code
-included in FastDoubleParser and the licenses and copyrights that apply to that code.
-
-## Schubfach
-
-jackson-core bundles a copy of the Schubfach number writing code <https://github.com/c4f7fcce9cb06515/Schubfach>.
-That code is available under an MIT license <https://github.com/c4f7fcce9cb06515/Schubfach/blob/master/todec/LICENSE>
-under the following copyright.
-
-Copyright 2018-2020 Raffaello Giulietti
-
-See Schubfach-LICENSE.
-```
-
-</details>
-
-<details>
-<summary><code>com.fasterxml.jackson.dataformat:jackson-dataformat-yaml (+1 more)</code></summary>
-
-Applies to:
-
-- `com.fasterxml.jackson.dataformat:jackson-dataformat-yaml`
-- `tools.jackson.dataformat:jackson-dataformat-yaml`
-
-```text
-# Jackson JSON processor
-
-Jackson is a high-performance, Free/Open Source JSON processing library.
-It was originally written by Tatu Saloranta (tatu.saloranta@iki.fi), and has
-been in development since 2007.
-It is currently developed by a community of developers.
-
-## Copyright
-
-Copyright 2007-, Tatu Saloranta (tatu.saloranta@iki.fi)
-
-## Licensing
-
-Jackson components are licensed under Apache (Software) License, version 2.0,
-as per accompanying LICENSE file.
-
-## Credits
-
-A list of contributors may be found from CREDITS file, which is included
-in some artifacts (usually source distributions); but is always available
-from the source code management (SCM) system project uses.
-```
-
-</details>
-
-<details>
-<summary><code>com.fasterxml.jackson.datatype:jackson-datatype-jsr310</code></summary>
-
-```text
-# Jackson JSON processor
-
-Jackson is a high-performance, Free/Open Source JSON processing library.
-It was originally written by Tatu Saloranta (tatu.saloranta@iki.fi), and has
-been in development since 2007.
-It is currently developed by a community of developers.
-
-## Licensing
-
-Jackson components are licensed under Apache (Software) License, version 2.0,
-as per accompanying LICENSE file.
-
-## Credits
-
-A list of contributors may be found from CREDITS file, which is included
 in some artifacts (usually source distributions); but is always available
 from the source code management (SCM) system project uses.
 ```
@@ -682,7 +562,40 @@ package in the Spring Framework library, distributed by VMware, Inc:
 </details>
 
 <details>
-<summary><code>io.swagger.core.v3:swagger-annotations-jakarta</code></summary>
+<summary><code>io.prometheus:prometheus-metrics-config (+5 more)</code></summary>
+
+Applies to:
+
+- `io.prometheus:prometheus-metrics-config`
+- `io.prometheus:prometheus-metrics-core`
+- `io.prometheus:prometheus-metrics-exposition-formats`
+- `io.prometheus:prometheus-metrics-exposition-textformats`
+- `io.prometheus:prometheus-metrics-model`
+- `io.prometheus:prometheus-metrics-tracer-common`
+
+```text
+Prometheus instrumentation library for JVM applications
+Copyright 2012-2015 The Prometheus Authors
+
+This product includes software developed at
+Boxever Ltd. (http://www.boxever.com/).
+
+This product includes software developed at
+SoundCloud Ltd. (http://soundcloud.com/).
+
+This product includes software developed as part of the
+Ocelli project by Netflix Inc. (https://github.com/Netflix/ocelli/).
+```
+
+</details>
+
+<details>
+<summary><code>io.swagger.core.v3:swagger-annotations (+1 more)</code></summary>
+
+Applies to:
+
+- `io.swagger.core.v3:swagger-annotations`
+- `io.swagger.core.v3:swagger-annotations-jakarta`
 
 ```text
 Swagger Core - swagger-annotations
@@ -694,7 +607,7 @@ Copy of the Apache 2.0 license can be found in `LICENSE` file.
 </details>
 
 <details>
-<summary><code>io.swagger.core.v3:swagger-core-jakarta</code></summary>
+<summary><code>io.swagger.core.v3:swagger-core</code></summary>
 
 ```text
 Swagger Core - swagger-core
@@ -706,7 +619,7 @@ Copy of the Apache 2.0 license can be found in `LICENSE` file.
 </details>
 
 <details>
-<summary><code>io.swagger.core.v3:swagger-models-jakarta</code></summary>
+<summary><code>io.swagger.core.v3:swagger-models</code></summary>
 
 ```text
 Swagger Core - swagger-models
@@ -1113,7 +1026,7 @@ limitations under the License.
 
 ```text
 Apache Commons Lang
-Copyright 2001-2025 The Apache Software Foundation
+Copyright 2001-2026 The Apache Software Foundation
 
 This product includes software developed at
 The Apache Software Foundation (https://www.apache.org/).
@@ -1482,8 +1395,8 @@ Applies to:
 - `org.springframework:spring-webmvc`
 
 ```text
-Spring Framework 7.0.9
-Copyright (c) 2002-2026 Pivotal, Inc.
+Spring Framework 7.1.0
+Copyright (c) 2002-2026 Broadcom Inc.
 
 This product is licensed to you under the Apache License, Version 2.0
 (the "License"). You may not use this product except in compliance with
@@ -1541,7 +1454,7 @@ Applies to:
 - `org.springframework.boot:spring-boot-webmvc`
 
 ```text
-Spring Boot 4.1.1
+Spring Boot 4.2.0
 Copyright (c) 2012-2026 VMware, Inc.
 
 This product is licensed to you under the Apache License, Version 2.0
@@ -1555,7 +1468,7 @@ the License.
 <summary><code>org.springframework.data:spring-data-commons</code></summary>
 
 ```text
-Spring Data Commons 4.1.1 (2026.0.1)
+Spring Data Commons 4.2.0 (2026.1.0)
 Copyright (c) [2010-2026] Pivotal Software, Inc.
 
 This product is licensed to you under the Apache License, Version 2.0 (the "License").
@@ -1573,7 +1486,7 @@ conditions of the subcomponent's license, as noted in the LICENSE file.
 <summary><code>org.springframework.data:spring-data-jpa</code></summary>
 
 ```text
-Spring Data JPA 4.1.1 (2026.0.1)
+Spring Data JPA 4.2.0 (2026.1.0)
 Copyright (c) 2015-2026 Pivotal Software, Inc.
 
 This product is licensed to you under the Apache License, Version 2.0
@@ -1657,6 +1570,35 @@ Copyright 2007-, Tatu Saloranta (tatu.saloranta@iki.fi)
 
 Jackson 3.x core and extension components are licensed under Apache License 2.0
 To find the details that apply to this artifact see the accompanying LICENSE file.
+
+## Credits
+
+A list of contributors may be found from CREDITS file, which is included
+in some artifacts (usually source distributions); but is always available
+from the source code management (SCM) system project uses.
+```
+
+</details>
+
+<details>
+<summary><code>tools.jackson.dataformat:jackson-dataformat-yaml</code></summary>
+
+```text
+# Jackson JSON processor
+
+Jackson is a high-performance, Free/Open Source JSON processing library.
+It was originally written by Tatu Saloranta (tatu.saloranta@iki.fi), and has
+been in development since 2007.
+It is currently developed by a community of developers.
+
+## Copyright
+
+Copyright 2007-, Tatu Saloranta (tatu.saloranta@iki.fi)
+
+## Licensing
+
+Jackson components are licensed under Apache (Software) License, version 2.0,
+as per accompanying LICENSE file.
 
 ## Credits
 
