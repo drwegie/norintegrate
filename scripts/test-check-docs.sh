@@ -118,7 +118,7 @@ run_scenario() {
 # must truncate to "" in extract_badge_value and be treated as "badge not
 # found", not compared against anything.
 mutate_b() {
-  sed_inplace 's/Spring_Boot-4\.1-green/Spring_Boot-_-green/' "$1/README.md"
+  sed_inplace 's/Spring_Boot-[0-9]+\.[0-9]+-green/Spring_Boot-_-green/' "$1/README.md"
 }
 
 # (c) Same guard as (b), for the Java badge, message starting with "_".
@@ -158,7 +158,7 @@ mutate_4() {
 # (5) README Spring Boot badge claims a version prefix that doesn't match
 # build.gradle.kts.
 mutate_5() {
-  sed_inplace 's/Spring_Boot-4\.1-green/Spring_Boot-4.0-green/' "$1/README.md"
+  sed_inplace 's/Spring_Boot-[0-9]+\.[0-9]+-green/Spring_Boot-4.0-green/' "$1/README.md"
 }
 
 # (K) Kotlin badge stale relative to build.gradle.kts's kotlin("jvm") version.
