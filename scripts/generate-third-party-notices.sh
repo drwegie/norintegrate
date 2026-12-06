@@ -6,7 +6,7 @@
 # dependencies are out of scope (handled separately).
 #
 # What this script does NOT do: it does not decide WHICH artifacts ship.
-# The ARTIFACTS list below is a fixed, reviewed set of 151 `group:artifact`
+# The ARTIFACTS list below is a fixed, reviewed set of 148 `group:artifact`
 # coordinates, with this project's own norintegrate-common artifact and Maven
 # BOM/platform pseudo-artifacts (jackson-bom, hibernate-platform,
 # spring-*-bom, etc. — which declare no code or license of their own)
@@ -84,10 +84,6 @@ ch.qos.logback:logback-classic
 ch.qos.logback:logback-core
 com.ethlo.time:itu
 com.fasterxml.jackson.core:jackson-annotations
-com.fasterxml.jackson.core:jackson-core
-com.fasterxml.jackson.core:jackson-databind
-com.fasterxml.jackson.dataformat:jackson-dataformat-yaml
-com.fasterxml.jackson.datatype:jackson-datatype-jsr310
 com.fasterxml:classmate
 com.github.victools:jsonschema-generator
 com.github.victools:jsonschema-module-jackson
@@ -114,9 +110,10 @@ io.prometheus:prometheus-metrics-exposition-formats
 io.prometheus:prometheus-metrics-exposition-textformats
 io.prometheus:prometheus-metrics-model
 io.prometheus:prometheus-metrics-tracer-common
+io.swagger.core.v3:swagger-annotations
 io.swagger.core.v3:swagger-annotations-jakarta
-io.swagger.core.v3:swagger-core-jakarta
-io.swagger.core.v3:swagger-models-jakarta
+io.swagger.core.v3:swagger-core
+io.swagger.core.v3:swagger-models
 jakarta.activation:jakarta.activation-api
 jakarta.annotation:jakarta.annotation-api
 jakarta.inject:jakarta.inject-api
