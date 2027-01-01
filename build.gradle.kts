@@ -1,9 +1,9 @@
 plugins {
-    id("org.springframework.boot") version "4.2.0" apply false
+    id("org.springframework.boot") version "4.2.1" apply false
     id("io.spring.dependency-management") version "1.1.7" apply false
     id("com.diffplug.spotless") version "8.12.0" apply false
-    kotlin("jvm") version "2.4.21" apply false
-    kotlin("plugin.spring") version "2.4.21" apply false
+    kotlin("jvm") version "2.5.0" apply false
+    kotlin("plugin.spring") version "2.5.0" apply false
 }
 
 allprojects {
@@ -48,15 +48,15 @@ subprojects {
 
     configure<io.spring.gradle.dependencymanagement.dsl.DependencyManagementExtension> {
         imports {
-            mavenBom("org.springframework.boot:spring-boot-dependencies:4.2.0")
+            mavenBom("org.springframework.boot:spring-boot-dependencies:4.2.1")
             mavenBom("org.testcontainers:testcontainers-bom:2.0.5")
-            mavenBom("org.springframework.ai:spring-ai-bom:2.1.0")
+            mavenBom("org.springframework.ai:spring-ai-bom:2.1.1")
         }
         dependencies {
             dependency("org.postgresql:postgresql:42.7.15")
-            dependency("org.apache.tomcat.embed:tomcat-embed-core:11.0.29")
-            dependency("org.apache.tomcat.embed:tomcat-embed-el:11.0.29")
-            dependency("org.apache.tomcat.embed:tomcat-embed-websocket:11.0.29")
+            dependency("org.apache.tomcat.embed:tomcat-embed-core:11.0.30")
+            dependency("org.apache.tomcat.embed:tomcat-embed-el:11.0.30")
+            dependency("org.apache.tomcat.embed:tomcat-embed-websocket:11.0.30")
             // Jackson 3 (tools.jackson) still compiles against the 2.x annotations
             // artifact, so both families move together. Importing the Jackson BOMs
             // does not work here — the Spring Boot plugin's own managed versions
@@ -77,10 +77,10 @@ subprojects {
             dependency("org.apache.logging.log4j:log4j-api:2.26.1")
             dependency("org.apache.logging.log4j:log4j-to-slf4j:2.26.1")
             dependency("com.fasterxml.jackson.core:jackson-annotations:2.23")
-            dependency("com.fasterxml.jackson.core:jackson-core:2.22.4")
-            dependency("com.fasterxml.jackson.core:jackson-databind:2.22.4")
-            dependency("tools.jackson.core:jackson-core:3.2.4")
-            dependency("tools.jackson.core:jackson-databind:3.2.4")
+            dependency("com.fasterxml.jackson.core:jackson-core:2.23.1")
+            dependency("com.fasterxml.jackson.core:jackson-databind:2.23.1")
+            dependency("tools.jackson.core:jackson-core:3.3.1")
+            dependency("tools.jackson.core:jackson-databind:3.3.1")
             // Boot 4.1.1 manages jackson-dataformat-yaml at 3.1.5, so without
             // this entry the yaml artifact stayed one minor behind core and
             // databind — the exact partial bump the note above warns about,
@@ -92,7 +92,7 @@ subprojects {
             // close came from (#97/#101/#103/#128/#130/#134/#137, all
             // dismissed as inaccurate on 2026-10-24). Pinning yaml to the
             // same 3.2.4 train removes the 3.1.5 BOM from the graph entirely.
-            dependency("tools.jackson.dataformat:jackson-dataformat-yaml:3.2.4")
+            dependency("tools.jackson.dataformat:jackson-dataformat-yaml:3.3.1")
         }
     }
 
